@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="dolphTop" x1="22" y1="24" x2="104" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#80dbff"/>
+      <stop offset="55%" stop-color="#3ca4eb"/>
+      <stop offset="100%" stop-color="#1e6ec2"/>
+    </linearGradient>
+    <linearGradient id="dolphBelly" x1="26" y1="68" x2="88" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0fbff"/>
+      <stop offset="100%" stop-color="#bfeaff"/>
+    </linearGradient>
+  </defs>
+  <!-- Water splash droplets -->
+  <circle cx="24" cy="36" r="3.5" fill="#9ceeff"/>
+  <circle cx="35" cy="24" r="2.6" fill="#c7f6ff"/>
+  <circle cx="100" cy="34" r="3" fill="#9ceeff"/>
+  <!-- Curved dorsal fin -->
+  <path d="M58 43 C65 24 80 23 82 32 C77 35 75 41 77 48 Z" fill="url(#dolphTop)" stroke="#124a8a" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Tail fluke -->
+  <path d="M92 80 C103 78 113 70 116 62 C110 62 102 68 98 73 C104 78 111 85 113 94 C105 94 96 90 88 84 Z" fill="url(#dolphTop)" stroke="#124a8a" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Sleek arching body with bottlenose rostrum -->
+  <path d="M12 73 C14 68 21 67 27 65 C33 48 50 38 71 42 C88 45 96 63 95 82 C85 88 73 84 63 79 C50 74 38 77 25 79 C17 80 11 77 12 73 Z" fill="url(#dolphTop)" stroke="#124a8a" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Pale belly curve -->
+  <path d="M27 77 C40 73 53 71 67 77 C76 81 84 84 91 81 C83 74 74 68 62 67 C48 66 36 69 27 77 Z" fill="url(#dolphBelly)"/>
+  <!-- Gloss highlight -->
+  <path d="M40 50 Q58 43 76 50" stroke="#c2f0ff" stroke-width="4.5" stroke-linecap="round" opacity="0.55"/>
+  <!-- Pectoral flipper -->
+  <path d="M52 74 C59 83 62 94 55 98 C48 96 44 87 45 77 Z" fill="#2e8be0" stroke="#124a8a" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Eye & rosy cheek -->
+  <circle cx="40" cy="60" r="5.6" fill="#ffffff" stroke="#124a8a" stroke-width="1.8"/>
+  <circle cx="39.2" cy="60.4" r="3.4" fill="#171b29"/>
+  <circle cx="37.8" cy="58.8" r="1.4" fill="#ffffff"/>
+  <ellipse cx="47" cy="67" rx="4.5" ry="2.6" fill="#ff8db3" opacity="0.55"/>
+  <!-- Friendly dolphin smile -->
+  <path d="M16 74 Q26 76 35 70" stroke="#124a8a" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+</svg>

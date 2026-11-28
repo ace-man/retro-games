@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="pengBody" cx="38%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#4e5e78"/>
+      <stop offset="60%" stop-color="#293447"/>
+      <stop offset="100%" stop-color="#171e2b"/>
+    </radialGradient>
+    <radialGradient id="pengBelly" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e3f0fa"/>
+    </radialGradient>
+    <linearGradient id="pengFeet" x1="34" y1="100" x2="94" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffb83b"/>
+      <stop offset="100%" stop-color="#e87314"/>
+    </linearGradient>
+  </defs>
+  <!-- Cute orange webbed feet -->
+  <ellipse cx="48" cy="107" rx="14" ry="7" fill="url(#pengFeet)" stroke="#8c4208" stroke-width="2.4"/>
+  <ellipse cx="80" cy="107" rx="14" ry="7" fill="url(#pengFeet)" stroke="#8c4208" stroke-width="2.4"/>
+  <!-- Happy outstretched flippers -->
+  <path d="M31 58 C17 64 13 80 21 89 C27 91 34 83 37 70 Z" fill="url(#pengBody)" stroke="#121824" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M97 58 C111 64 115 80 107 89 C101 91 94 83 91 70 Z" fill="url(#pengBody)" stroke="#121824" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Plump penguin body -->
+  <path d="M31 66 C31 35 45 20 64 20 C83 20 97 35 97 66 C97 92 85 106 64 106 C43 106 31 92 31 66 Z" fill="url(#pengBody)" stroke="#121824" stroke-width="2.8"/>
+  <!-- Heart-shaped white face & snowy belly -->
+  <path d="M64 42 C57 32 41 35 41 51 C41 60 45 64 43 74 C41 88 49 101 64 101 C79 101 87 88 85 74 C83 64 87 60 87 51 C87 35 71 32 64 42 Z" fill="url(#pengBelly)"/>
+  <!-- Cozy red-coral scarf -->
+  <path d="M40 65 Q64 74 88 65 L86 73 Q64 81 42 73 Z" fill="#ff5470" stroke="#9e2038" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M72 71 L79 88 L70 89 L65 73 Z" fill="#ff5470" stroke="#9e2038" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Glossy eyes -->
+  <circle cx="51" cy="49" r="5.8" fill="#171e2b"/>
+  <circle cx="77" cy="49" r="5.8" fill="#171e2b"/>
+  <circle cx="49.2" cy="47.2" r="2.2" fill="#ffffff"/>
+  <circle cx="75.2" cy="47.2" r="2.2" fill="#ffffff"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="44" cy="57" rx="5.2" ry="3.2" fill="#ff82a8" opacity="0.6"/>
+  <ellipse cx="84" cy="57" rx="5.2" ry="3.2" fill="#ff82a8" opacity="0.6"/>
+  <!-- Cute diamond orange beak -->
+  <path d="M56 54 Q64 49 72 54 L64 64 Z" fill="url(#pengFeet)" stroke="#8c4208" stroke-width="2" stroke-linejoin="round"/>
+</svg>

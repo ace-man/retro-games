@@ -19,6 +19,10 @@ Fast lookup map of repository elements modeled as **nodes** and **edges** so LLM
 | `junior:phonics-audio` | `script` | `junior-games/audio/phonics-audio.js` | Shared Web Audio / HTMLAudio British phonics playback engine + 18 cycling cue-word sprites (`window.PhonicsAudio`) |
 | `dir:junior-images` | `directory` | `junior-games/images/phonics/` | Shared 29 high-res `.svg` phonics illustrations (17 MIT Fluent Emoji + 12 custom) & swap `README.md` |
 | `junior:phonics-images` | `script` | `junior-games/images/phonics-images.js` | Shared SVG preload, in-memory cache & Canvas draw helper with pixel-sprite fallback (`window.PhonicsImages`) |
+| `dir:junior-animals-audio` | `directory` | `junior-games/audio/animals/` | Shared British English animal word/praise `.m4a` clips (`words/`) and 20 real animal recordings (`sounds/`) & attribution `README.md` |
+| `junior:animals-audio` | `script` | `junior-games/audio/animals-audio.js` | Shared Web Audio / HTMLAudio British English animal voice & real animal sound playback engine (`window.AnimalsAudio`) |
+| `dir:junior-animals-images` | `directory` | `junior-games/images/animals/` | Shared 20 custom animal `.svg` illustrations & 6 habitat scene `.svg` backgrounds (`habitats/`) & swap `README.md` |
+| `junior:animals-images` | `script` | `junior-games/images/animals-images.js` | Shared animal & habitat SVG preload, cache & Canvas draw helper with procedural fallback (`window.AnimalsImages`) |
 | `junior:guard` | `script` | `junior-games/shared/junior-guard.js` | Shared toddler-lock module: blocks touch/swipe-back/pinch/context-menu/history-back gestures and mounts slim standalone adult Back + Exit Fullscreen controls (`window.JuniorGuard`) |
 | `doc:index` | `doc` | `docs/index.md` | This graph-style repository index |
 | `doc:overview` | `doc` | `docs/implementation/overview.md` | Thin architecture and cross-file relationship overview |
@@ -44,6 +48,9 @@ junior:*      --loads-->       junior:guard
 junior:phonics-pop, junior:phonics-trace, junior:word-builder --loads--> junior:phonics-audio, junior:phonics-images
 junior:phonics-audio --plays--> dir:junior-audio
 junior:phonics-images --renders--> dir:junior-images
+junior:animal-sorter --loads--> junior:animals-audio, junior:animals-images
+junior:animals-audio --plays--> dir:junior-animals-audio
+junior:animals-images --renders--> dir:junior-animals-images
 doc:agents    --governs-->     doc:index
 doc:agents    --governs-->     doc:overview
 skill:retro-standard --governs--> dir:games, dir:junior-games

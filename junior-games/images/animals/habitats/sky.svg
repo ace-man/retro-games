@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="264" viewBox="0 0 320 220" fill="none">
+  <defs>
+    <linearGradient id="sSky" x1="0" y1="0" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3eb5ff"/>
+      <stop offset="55%" stop-color="#87dcff"/>
+      <stop offset="100%" stop-color="#dcf6ff"/>
+    </linearGradient>
+    <radialGradient id="sSun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8ad"/>
+      <stop offset="65%" stop-color="#ffd93b"/>
+      <stop offset="100%" stop-color="#ffb624"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="220" fill="url(#sSky)"/>
+  <!-- Pastel rainbow arc -->
+  <g fill="none" stroke-linecap="round" opacity="0.72">
+    <path d="M36 196 A124 124 0 0 1 284 196" stroke="#ff6b8b" stroke-width="10"/>
+    <path d="M46 196 A114 114 0 0 1 274 196" stroke="#ffad42" stroke-width="10"/>
+    <path d="M56 196 A104 104 0 0 1 264 196" stroke="#ffe54d" stroke-width="10"/>
+    <path d="M66 196 A94 94 0 0 1 254 196" stroke="#62d96b" stroke-width="10"/>
+    <path d="M76 196 A84 84 0 0 1 244 196" stroke="#5cc4ff" stroke-width="10"/>
+  </g>
+  <!-- Warm glowing sun -->
+  <circle cx="264" cy="48" r="34" fill="#fff099" opacity="0.35"/>
+  <circle cx="264" cy="48" r="23" fill="url(#sSun)"/>
+  <!-- Fluffy storybook clouds -->
+  <g fill="#ffffff">
+    <circle cx="48" cy="64" r="18"/>
+    <circle cx="70" cy="54" r="24"/>
+    <circle cx="94" cy="64" r="18"/>
+    <rect x="46" y="64" width="50" height="18" rx="9"/>
+  </g>
+  <g fill="#ffffff" opacity="0.96">
+    <circle cx="204" cy="112" r="16"/>
+    <circle cx="224" cy="102" r="22"/>
+    <circle cx="246" cy="112" r="16"/>
+    <rect x="202" y="112" width="46" height="16" rx="8"/>
+  </g>
+  <!-- Soft cloud bank at bottom -->
+  <g fill="#ffffff">
+    <circle cx="24" cy="204" r="32"/>
+    <circle cx="78" cy="196" r="36"/>
+    <circle cx="136" cy="206" r="32"/>
+    <circle cx="192" cy="198" r="36"/>
+    <circle cx="250" cy="204" r="34"/>
+    <circle cx="300" cy="198" r="32"/>
+  </g>
+  <!-- Tiny cheerful stars -->
+  <path d="M148 34 L151 41 L158 44 L151 47 L148 54 L145 47 L138 44 L145 41 Z" fill="#fff6a8"/>
+  <path d="M222 44 L224 49 L229 51 L224 53 L222 58 L220 53 L215 51 L220 49 Z" fill="#fff6a8"/>
+</svg>

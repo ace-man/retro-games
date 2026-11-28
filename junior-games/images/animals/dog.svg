@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="dogFur" cx="40%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#ffd996"/>
+      <stop offset="58%" stop-color="#eda955"/>
+      <stop offset="100%" stop-color="#c97d2c"/>
+    </radialGradient>
+    <linearGradient id="dogEar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b86b2d"/>
+      <stop offset="100%" stop-color="#7a4114"/>
+    </linearGradient>
+    <radialGradient id="dogMuzzle" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fff8e6"/>
+      <stop offset="100%" stop-color="#fae0b4"/>
+    </radialGradient>
+  </defs>
+  <!-- Floppy caramel ears -->
+  <ellipse cx="26" cy="64" rx="14" ry="26" transform="rotate(14 26 64)" fill="url(#dogEar)" stroke="#572c0c" stroke-width="2.6"/>
+  <ellipse cx="102" cy="64" rx="14" ry="26" transform="rotate(-14 102 64)" fill="url(#dogEar)" stroke="#572c0c" stroke-width="2.6"/>
+  <!-- Cute red collar peek -->
+  <path d="M40 96 Q64 108 88 96 L84 107 Q64 116 44 107 Z" fill="#ff4d6d" stroke="#8c1d34" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="64" cy="109" r="5" fill="#ffe14d" stroke="#9e7408" stroke-width="1.8"/>
+  <!-- Puppy head -->
+  <circle cx="64" cy="60" r="37" fill="url(#dogFur)" stroke="#754116" stroke-width="2.8"/>
+  <!-- Cute dark eye patch -->
+  <ellipse cx="78" cy="54" rx="14" ry="12" transform="rotate(14 78 54)" fill="#bd7230" opacity="0.55"/>
+  <ellipse cx="50" cy="36" rx="11" ry="4.8" transform="rotate(-16 50 36)" fill="#fff0c4" opacity="0.55"/>
+  <!-- Soft cream muzzle -->
+  <ellipse cx="64" cy="74" rx="20" ry="15" fill="url(#dogMuzzle)" stroke="#c28d4e" stroke-width="1.8"/>
+  <!-- Expressive eyes -->
+  <circle cx="49" cy="53" r="6.8" fill="#ffffff" stroke="#4f290d" stroke-width="1.8"/>
+  <circle cx="79" cy="53" r="6.8" fill="#ffffff" stroke="#4f290d" stroke-width="1.8"/>
+  <circle cx="49.8" cy="53.6" r="4.1" fill="#1e1514"/>
+  <circle cx="78.2" cy="53.6" r="4.1" fill="#1e1514"/>
+  <circle cx="48.2" cy="51.6" r="1.8" fill="#ffffff"/>
+  <circle cx="76.6" cy="51.6" r="1.8" fill="#ffffff"/>
+  <!-- Happy pink tongue -->
+  <path d="M58 83 L58 93 C58 98 70 98 70 93 L70 83 Z" fill="#ff6b90" stroke="#9e2647" stroke-width="2"/>
+  <path d="M64 84 L64 93" stroke="#c93a61" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Dark button nose & smile -->
+  <ellipse cx="64" cy="68" rx="8.5" ry="6" fill="#362118"/>
+  <ellipse cx="61.5" cy="66" rx="2.6" ry="1.3" fill="#7a5b4f"/>
+  <path d="M64 74 L64 78 M54 78 Q59 85 64 78 Q69 85 74 78" stroke="#4f290d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

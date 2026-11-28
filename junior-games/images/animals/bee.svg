@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="beeBody" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#fff07a"/>
+      <stop offset="55%" stop-color="#ffd02b"/>
+      <stop offset="100%" stop-color="#e39c0c"/>
+    </radialGradient>
+    <linearGradient id="wingGrad" x1="56" y1="16" x2="88" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#b8eeff" stop-opacity="0.82"/>
+    </linearGradient>
+    <clipPath id="beeClip">
+      <ellipse cx="64" cy="72" rx="38" ry="29"/>
+    </clipPath>
+  </defs>
+  <!-- Cute curling antennae -->
+  <path d="M40 48 C34 34 26 27 20 31" stroke="#362417" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <circle cx="19" cy="31" r="4.2" fill="#362417"/>
+  <path d="M51 45 C48 30 43 22 37 25" stroke="#362417" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <circle cx="36" cy="25" r="4.2" fill="#362417"/>
+  <!-- Translucent fluttering wings -->
+  <ellipse cx="56" cy="38" rx="14" ry="20" transform="rotate(-18 56 38)" fill="url(#wingGrad)" stroke="#5fa8d6" stroke-width="2.2"/>
+  <ellipse cx="78" cy="39" rx="15" ry="21" transform="rotate(22 78 39)" fill="url(#wingGrad)" stroke="#5fa8d6" stroke-width="2.2"/>
+  <!-- Little stinger -->
+  <path d="M99 70 L113 73 L99 78 Z" fill="#362417" stroke="#24170d" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Plump striped bee body -->
+  <ellipse cx="64" cy="72" rx="38" ry="29" fill="url(#beeBody)" stroke="#362417" stroke-width="3"/>
+  <g clip-path="url(#beeClip)">
+    <path d="M57 38 C52 58 52 84 58 106 L70 106 C64 84 64 58 69 38 Z" fill="#362417"/>
+    <path d="M77 38 C72 58 72 84 78 106 L90 106 C84 84 84 58 89 38 Z" fill="#362417"/>
+    <ellipse cx="47" cy="54" rx="12" ry="5" transform="rotate(-14 47 54)" fill="#fff9ba" opacity="0.65"/>
+  </g>
+  <ellipse cx="64" cy="72" rx="38" ry="29" stroke="#362417" stroke-width="3" fill="none"/>
+  <!-- Happy face -->
+  <circle cx="38" cy="65" r="6" fill="#ffffff" stroke="#362417" stroke-width="1.8"/>
+  <circle cx="37.2" cy="65.4" r="3.6" fill="#1e1714"/>
+  <circle cx="35.8" cy="63.8" r="1.5" fill="#ffffff"/>
+  <circle cx="51" cy="65" r="5.5" fill="#ffffff" stroke="#362417" stroke-width="1.8"/>
+  <circle cx="50.2" cy="65.4" r="3.3" fill="#1e1714"/>
+  <circle cx="48.8" cy="63.8" r="1.4" fill="#ffffff"/>
+  <ellipse cx="32" cy="75" rx="5" ry="3.2" fill="#ff789e" opacity="0.6"/>
+  <ellipse cx="52" cy="75" rx="4.5" ry="3" fill="#ff789e" opacity="0.5"/>
+  <path d="M36 77 Q43 83 49 77" stroke="#362417" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+</svg>

@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Animal Sorter</title>
     <meta
       name="description"
-      content="Toddler-friendly touch animal sorting game: drag cute animals into illustrated habitats to hear their names and sounds."
+      content="Toddler-friendly touch animal sorting game with custom illustrated animals, British English spoken names, and real animal sounds."
     />
     <meta name="game:genre" content="Puzzle" />
     <meta name="game:tags" content="toddler, kids, animals, sorting, touch" />
@@ -20,7 +20,7 @@
     <meta name="game:color" content="#39e58c" />
     <style>
       :root {
-        --target-size: 38px;
+        --target-size: 44px;
         --hud-bg: rgba(16, 26, 48, 0.8);
         --hud-border: #39e58c;
         --hud-text: #ffffff;
@@ -29,7 +29,7 @@
 
       @media (pointer: coarse) {
         :root {
-          --target-size: 46px;
+          --target-size: 48px;
         }
       }
 
@@ -37,11 +37,18 @@
       body {
         margin: 0;
         width: 100%;
+        width: 100dvw;
         height: 100%;
+        height: 100dvh;
         overflow: hidden;
+        overscroll-behavior: none;
+        touch-action: none;
         background: #000;
         font-family: "Courier New", Courier, monospace;
         -webkit-tap-highlight-color: transparent;
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+        user-select: none;
       }
 
       main.stage {
@@ -49,6 +56,9 @@
         width: 100%;
         height: 100%;
         container: stage / inline-size;
+        content-visibility: auto;
+        contain-intrinsic-size: auto 100dvh;
+        touch-action: none;
       }
 
       #game {
@@ -56,6 +66,7 @@
         width: 100%;
         height: 100%;
         touch-action: none;
+        -webkit-touch-callout: none;
         -webkit-user-select: none;
         user-select: none;
         cursor: grab;
@@ -81,6 +92,7 @@
 
       .hud-btn {
         pointer-events: auto;
+        touch-action: manipulation;
         min-inline-size: var(--target-size);
         min-block-size: var(--target-size);
         padding: 4px 10px;
@@ -93,6 +105,7 @@
         align-items: center;
         justify-content: center;
         cursor: pointer;
+        -webkit-touch-callout: none;
         -webkit-user-select: none;
         user-select: none;
         box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
@@ -196,9 +209,11 @@
         </button>
       </div>
 
-      <div id="live-status" class="visually-hidden" aria-live="polite"></div>
+      <div id="live-status" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
     </main>
 
+    <script src="audio/animals-audio.js"></script>
+    <script src="images/animals-images.js"></script>
     <script>
       (() => {
         "use strict";
@@ -366,23 +381,33 @@
         // ---- Audio & Speech Engine (strictly silent until first user gesture) ----
         let audioCtx = null;
         let hasUserGesture = false;
+        let audioPreloaded = false;
         let muted = false;
         let preferredVoice = null;
+        let celebrationVoiceTimer = null;
 
         function unlockAudio() {
           hasUserGesture = true;
           if (muted) return;
           const AudioCtor = window.AudioContext || window.webkitAudioContext;
-          if (!AudioCtor) return;
-          if (!audioCtx) {
-            try {
-              audioCtx = new AudioCtor();
-            } catch (_) {
-              audioCtx = null;
+          if (AudioCtor) {
+            if (!audioCtx) {
+              try {
+                audioCtx = new AudioCtor();
+              } catch (_) {
+                audioCtx = null;
+              }
+            }
+            if (audioCtx && audioCtx.state === "suspended") {
+              audioCtx.resume().catch(() => {});
             }
           }
-          if (audioCtx && audioCtx.state === "suspended") {
-            audioCtx.resume().catch(() => {});
+          if (window.AnimalsAudio) {
+            window.AnimalsAudio.unlock(audioCtx);
+            if (!audioPreloaded) {
+              audioPreloaded = true;
+              window.AnimalsAudio.preload();
+            }
           }
         }
 
@@ -390,9 +415,11 @@
           if (!window.speechSynthesis || !window.speechSynthesis.getVoices) return null;
           const voices = window.speechSynthesis.getVoices();
           if (!voices || !voices.length) return null;
+          const enGb = voices.filter((v) => v.lang && /^en[-_]GB/i.test(v.lang));
+          const gbFriendly = enGb.find((v) => /libby|sonia|serena|martha|kate|daniel|natural|neural|google uk/i.test(v.name));
+          if (gbFriendly || enGb[0]) return gbFriendly || enGb[0];
           const en = voices.filter((v) => v.lang && v.lang.toLowerCase().startsWith("en"));
-          const friendly = en.find((v) => /samantha|karen|moira|aria|google us english|daniel|tessa/i.test(v.name));
-          return friendly || en[0] || voices[0];
+          return en[0] || voices[0];
         }
 
         if (window.speechSynthesis && window.speechSynthesis.addEventListener) {
@@ -402,6 +429,13 @@
         }
 
         function stopSpeech() {
+          if (celebrationVoiceTimer) {
+            clearTimeout(celebrationVoiceTimer);
+            celebrationVoiceTimer = null;
+          }
+          if (window.AnimalsAudio) {
+            window.AnimalsAudio.stop();
+          }
           if (!window.speechSynthesis) return;
           try {
             window.speechSynthesis.cancel();
@@ -414,18 +448,28 @@
           if (!hasUserGesture || muted) return;
           if (!window.speechSynthesis || typeof window.SpeechSynthesisUtterance !== "function") return;
           try {
-            stopSpeech();
+            if (window.speechSynthesis) window.speechSynthesis.cancel();
             const u = new window.SpeechSynthesisUtterance(text);
             if (!preferredVoice) preferredVoice = pickVoice();
             if (preferredVoice) u.voice = preferredVoice;
-            u.lang = (preferredVoice && preferredVoice.lang) || "en-US";
-            u.rate = (opts && opts.rate) || 0.92;
-            u.pitch = (opts && opts.pitch) || 1.12;
+            u.lang = (preferredVoice && preferredVoice.lang) || "en-GB";
+            u.rate = (opts && opts.rate) || 0.9;
+            u.pitch = (opts && opts.pitch) || 1.08;
             u.volume = 1;
             window.speechSynthesis.speak(u);
           } catch (_) {
             // Ignore speech synthesis failures
           }
+        }
+
+        function speakAnimalName(animalDef) {
+          if (!hasUserGesture || muted || !animalDef) return;
+          unlockAudio();
+          if (window.AnimalsAudio) {
+            window.AnimalsAudio.playWord(animalDef.id, { text: animalDef.name });
+            return;
+          }
+          speakText(animalDef.name, { rate: 0.9, pitch: 1.08 });
         }
 
         function createNoiseBuffer(ac, duration) {
@@ -622,8 +666,26 @@
           });
         }
 
-        // Custom synthesized cartoon sound effect for every animal!
+        // Play real animal recording first, falling back to procedural Web Audio synth if offline/missing
         function playAnimalSound(animalId) {
+          if (!hasUserGesture || muted) return;
+          unlockAudio();
+
+          if (window.AnimalsAudio) {
+            window.AnimalsAudio.playSound(animalId, {
+              volume: 0.92,
+              fallback: () => playSynthAnimalSound(animalId),
+            });
+            playHappyChime(0.02);
+            return;
+          }
+
+          playSynthAnimalSound(animalId);
+          playHappyChime(0.32);
+        }
+
+        // Procedural Web Audio fallback sound effect for every animal
+        function playSynthAnimalSound(animalId) {
           if (!hasUserGesture || muted) return;
           unlockAudio();
 
@@ -715,14 +777,6 @@
             default:
               playHappyChime(0);
               break;
-          }
-
-          playHappyChime(0.32);
-
-          // Follow with cheerful spoken animal sound so toddlers hear the playful word too
-          const animal = ANIMALS[animalId];
-          if (animal && animal.soundText) {
-            speakText(animal.soundText, { rate: 0.94, pitch: 1.2 });
           }
         }
 
@@ -1117,12 +1171,12 @@
               return;
             }
 
-            // Select and name the animal!
+            // Select and name the animal in clear British English!
             selectedAnimal = animal;
             animal.state = "dragging";
             animal.bounceTimer = 0.25;
             playPickupPop();
-            speakText(animal.def.name, { rate: 0.9, pitch: 1.12 });
+            speakAnimalName(animal.def);
             showSpeechBubble(animal.def.name, animal.x, animal.y - animal.r * 1.25, "#ffffff");
             announce(`Selected ${animal.def.name}`);
 
@@ -1227,6 +1281,9 @@
         btnMute.addEventListener("click", () => {
           hasUserGesture = true;
           muted = !muted;
+          if (window.AnimalsAudio) {
+            window.AnimalsAudio.setMuted(muted);
+          }
           if (muted) {
             stopSpeech();
           } else {
@@ -1397,10 +1454,19 @@
               roundsCompleted += 1;
               saveCount(STORAGE_ROUNDS, roundsCompleted);
               playRoundFanfare();
-              speakText("Yay! Great job!", { rate: 0.92, pitch: 1.2 });
+              if (celebrationVoiceTimer) clearTimeout(celebrationVoiceTimer);
+              celebrationVoiceTimer = setTimeout(() => {
+                celebrationVoiceTimer = null;
+                if (muted || mode !== "roundComplete") return;
+                if (window.AnimalsAudio) {
+                  window.AnimalsAudio.playCelebration();
+                } else {
+                  speakText("Well done!", { rate: 0.9, pitch: 1.1 });
+                }
+              }, 360);
               spawnBurst(W * 0.3, H * 0.38, ["#ffe14d", "#ff6b9d", "#39e58c", "#38d9ff"], 24, 1.25);
               spawnBurst(W * 0.7, H * 0.38, ["#ffe14d", "#ff9f43", "#b88cff", "#39e58c"], 24, 1.25);
-              announce("Round complete! Great job! Tap Next for more animals.");
+              announce("Round complete! Well done! Tap Next for more animals.");
             }
           }
 
@@ -1509,7 +1575,47 @@
           roundRectPath(x, y, w, h, 24);
           ctx.clip();
 
-          if (id === "jungle") {
+          const drewHabitatSvg =
+            window.AnimalsImages && window.AnimalsImages.drawHabitat(ctx, id, x, y, w, h);
+
+          if (drewHabitatSvg) {
+            // Subtle ambient live accents over the custom SVG scene
+            if (!reducedMotion) {
+              ctx.save();
+              if (id === "ocean" || id === "pond") {
+                ctx.fillStyle = "rgba(255, 255, 255, 0.32)";
+                for (let i = 0; i < 5; i++) {
+                  const bx = x + w * (0.14 + i * 0.18) + Math.sin(elapsed * 1.4 + i * 2.1) * 5;
+                  const by = y + h - (((elapsed * 18 + i * 47) % (h * 0.85)) + h * 0.08);
+                  ctx.beginPath();
+                  ctx.arc(bx, by, 2.5 + (i % 3) * 1.4, 0, Math.PI * 2);
+                  ctx.fill();
+                }
+              } else if (id === "snow") {
+                ctx.fillStyle = "rgba(255, 255, 255, 0.8)";
+                for (let i = 0; i < 8; i++) {
+                  const sx = x + w * ((i * 0.13 + 0.06) % 1) + Math.sin(elapsed * 1.1 + i) * 7;
+                  const sy = y + ((elapsed * 22 + i * 39) % h);
+                  ctx.beginPath();
+                  ctx.arc(sx, sy, 2 + (i % 3) * 0.9, 0, Math.PI * 2);
+                  ctx.fill();
+                }
+              } else {
+                ctx.fillStyle = "rgba(255, 252, 210, 0.38)";
+                for (let i = 0; i < 4; i++) {
+                  const px = x + w * (0.18 + i * 0.22) + Math.sin(elapsed * 1.2 + i * 1.7) * 6;
+                  const py = y + h * (0.22 + (i % 2) * 0.2) + Math.cos(elapsed * 1.5 + i) * 4;
+                  const pr = 2 + Math.sin(elapsed * 2.6 + i * 1.3) * 1.2;
+                  if (pr > 0.6) {
+                    ctx.beginPath();
+                    ctx.arc(px, py, pr, 0, Math.PI * 2);
+                    ctx.fill();
+                  }
+                }
+              }
+              ctx.restore();
+            }
+          } else if (id === "jungle") {
             drawJungleScene(x, y, w, h, sway);
           } else if (id === "ocean") {
             drawOceanScene(x, y, w, h, sway);
@@ -2019,6 +2125,10 @@
         }
 
         function drawAnimalArtwork(id, r, phase) {
+          if (window.AnimalsImages && window.AnimalsImages.drawAnimal(ctx, id, 0, 0, r * 2.04)) {
+            return;
+          }
+
           const blink = !reducedMotion && Math.sin(elapsed * 0.85 + phase) > 0.965;
           const wag = reducedMotion ? 0 : Math.sin(elapsed * 4 + phase) * 0.12;
 
@@ -3084,17 +3194,58 @@
           }
         }
 
-        // ---- Main RAF Loop ----
+        // ---- Main RAF Loop (stops when off-screen or hidden) ----
+        const stageEl = canvas.parentElement;
         let lastTime = performance.now();
+        let rafId = 0;
+        let stageSkipped = false;
+
+        function startLoop() {
+          if (rafId || stageSkipped || document.hidden) return;
+          lastTime = performance.now();
+          rafId = requestAnimationFrame(loop);
+        }
+
+        function stopLoop() {
+          if (!rafId) return;
+          cancelAnimationFrame(rafId);
+          rafId = 0;
+        }
+
         function loop(now) {
+          rafId = 0;
+          if (stageSkipped || document.hidden) return;
           const dt = Math.min(Math.max((now - lastTime) / 1000, 0), 0.05);
           lastTime = now;
           update(dt);
           render();
-          requestAnimationFrame(loop);
+          rafId = requestAnimationFrame(loop);
         }
 
+        if (stageEl) {
+          stageEl.addEventListener("contentvisibilityautostatechange", (e) => {
+            stageSkipped = Boolean(e.skipped);
+            if (stageSkipped) {
+              stopLoop();
+            } else {
+              resize();
+              startLoop();
+            }
+          });
+        }
+
+        document.addEventListener("visibilitychange", () => {
+          if (document.hidden) {
+            stopLoop();
+          } else {
+            startLoop();
+          }
+        });
+
         // Boot
+        if (window.AnimalsImages) {
+          window.AnimalsImages.preload();
+        }
         window.addEventListener("resize", resize);
         if (typeof ResizeObserver === "function") {
           new ResizeObserver(resize).observe(canvas);
@@ -3102,7 +3253,8 @@
         setupRound(0);
         resize();
         syncHud();
-        requestAnimationFrame(loop);
+        render();
+        startLoop();
       })();
     </script>
     <script src="shared/junior-guard.js" defer></script>

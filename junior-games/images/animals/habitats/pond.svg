@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="264" viewBox="0 0 320 220" fill="none">
+  <defs>
+    <linearGradient id="pSky" x1="0" y1="0" x2="0" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#84e0ff"/>
+      <stop offset="100%" stop-color="#d8f7e8"/>
+    </linearGradient>
+    <linearGradient id="pWater" x1="0" y1="100" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3ad4d9"/>
+      <stop offset="55%" stop-color="#1aa3b8"/>
+      <stop offset="100%" stop-color="#126e8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" fill="url(#pSky)"/>
+  <!-- Soft grassy distant bank -->
+  <path d="M0 112 Q85 82 175 104 Q252 84 320 108 L320 135 L0 135 Z" fill="#65cf5b"/>
+  <!-- Shimmering pond water -->
+  <rect x="0" y="108" width="320" height="112" fill="url(#pWater)"/>
+  <!-- Water reflection lines -->
+  <g stroke="#a6f5f5" stroke-width="3" stroke-linecap="round" opacity="0.45">
+    <path d="M52 132 L112 132"/>
+    <path d="M188 128 L254 128"/>
+    <path d="M114 156 L196 156"/>
+    <path d="M68 188 L138 188"/>
+  </g>
+  <!-- Cattails / reeds on left and right banks -->
+  <g stroke="#2a8738" stroke-width="3.6" stroke-linecap="round">
+    <path d="M24 166 Q18 112 26 62"/>
+    <path d="M40 172 Q46 118 38 74"/>
+    <path d="M286 168 Q294 114 282 64"/>
+    <path d="M300 174 Q298 124 306 80"/>
+  </g>
+  <rect x="20" y="64" width="11" height="28" rx="5.5" fill="#7d4424" stroke="#4a2510" stroke-width="1.6"/>
+  <rect x="33" y="76" width="10" height="24" rx="5" fill="#7d4424" stroke="#4a2510" stroke-width="1.6"/>
+  <rect x="277" y="66" width="11" height="28" rx="5.5" fill="#7d4424" stroke="#4a2510" stroke-width="1.6"/>
+  <!-- Foreground grassy edges -->
+  <path d="M0 162 Q48 152 68 186 Q44 216 0 220 Z" fill="#4cb545"/>
+  <path d="M320 164 Q272 152 252 188 Q276 216 320 220 Z" fill="#4cb545"/>
+  <!-- Big green lily pads with notches -->
+  <path d="M104 168 A32 14 0 1 1 116 159 L104 168 Z" fill="#4fd153" stroke="#1f7a2c" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M224 182 A34 15 0 1 1 236 172 L224 182 Z" fill="#4fd153" stroke="#1f7a2c" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M168 142 A22 10 0 1 1 176 136 L168 142 Z" fill="#5ce060" stroke="#1f7a2c" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Blooming pink water lily -->
+  <g transform="translate(226 174)">
+    <ellipse cx="-10" cy="0" rx="9" ry="4.5" transform="rotate(-18 -10 0)" fill="#ff8ab3"/>
+    <ellipse cx="10" cy="0" rx="9" ry="4.5" transform="rotate(18 10 0)" fill="#ff8ab3"/>
+    <ellipse cx="-5" cy="-4" rx="7" ry="4.5" transform="rotate(-48 -5 -4)" fill="#ffadc9"/>
+    <ellipse cx="5" cy="-4" rx="7" ry="4.5" transform="rotate(48 5 -4)" fill="#ffadc9"/>
+    <ellipse cx="0" cy="-6" rx="5" ry="7" fill="#ffd1e2"/>
+    <circle cx="0" cy="-2" r="4" fill="#ffe14d"/>
+  </g>
+</svg>

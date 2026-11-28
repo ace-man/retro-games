@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="264" viewBox="0 0 320 220" fill="none">
+  <defs>
+    <linearGradient id="nSky" x1="0" y1="0" x2="0" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3c8ce7"/>
+      <stop offset="55%" stop-color="#85d2ff"/>
+      <stop offset="100%" stop-color="#e3f7ff"/>
+    </linearGradient>
+    <linearGradient id="nSnow1" x1="0" y1="130" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cde9ff"/>
+    </linearGradient>
+    <linearGradient id="nIce" x1="0" y1="158" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e8f9ff"/>
+      <stop offset="100%" stop-color="#a8dcff"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" fill="url(#nSky)"/>
+  <!-- Soft pastel aurora ribbons -->
+  <path d="M0 44 Q82 14 166 42 Q248 68 320 28 L320 62 Q248 96 166 72 Q82 44 0 74 Z" fill="#8effe0" opacity="0.28"/>
+  <!-- Snowy polar mountains -->
+  <polygon points="-10,162 66,76 142,162" fill="#8bbfe8"/>
+  <polygon points="44,101 66,76 88,101 75,97 66,105 56,97" fill="#ffffff"/>
+  <polygon points="108,164 198,66 288,164" fill="#9bcbf0"/>
+  <polygon points="172,94 198,66 224,94 210,89 198,99 186,89" fill="#ffffff"/>
+  <polygon points="222,162 288,92 340,162" fill="#7cb3e0"/>
+  <polygon points="269,112 288,92 307,112 296,109 288,116 279,109" fill="#ffffff"/>
+  <!-- Snow-dusted pine trees -->
+  <g>
+    <polygon points="32,148 48,106 64,148" fill="#2d7a6e"/>
+    <polygon points="36,126 48,96 60,126" fill="#3a9685"/>
+    <polygon points="41,110 48,96 55,110" fill="#ffffff"/>
+  </g>
+  <g>
+    <polygon points="262,148 278,106 294,148" fill="#2d7a6e"/>
+    <polygon points="266,126 278,96 290,126" fill="#3a9685"/>
+    <polygon points="271,110 278,96 285,110" fill="#ffffff"/>
+  </g>
+  <!-- Rolling snowdrifts & icy floe -->
+  <path d="M0 156 Q86 130 174 154 Q254 134 320 152 L320 220 L0 220 Z" fill="url(#nSnow1)"/>
+  <path d="M0 182 Q110 164 218 184 Q276 172 320 182 L320 220 L0 220 Z" fill="url(#nIce)"/>
+  <!-- Cozy little igloo -->
+  <g transform="translate(88 134)">
+    <path d="M0 24 A22 20 0 0 1 44 24 Z" fill="#ffffff" stroke="#8abde3" stroke-width="2"/>
+    <path d="M4 16 Q22 14 40 16 M9 9 Q22 7 35 9" stroke="#bce0fa" stroke-width="1.4" fill="none"/>
+    <path d="M16 24 A6 7 0 0 1 28 24 Z" fill="#3b75ad"/>
+  </g>
+  <!-- Gentle snowflakes -->
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="48" cy="36" r="3"/>
+    <circle cx="116" cy="52" r="2.5"/>
+    <circle cx="164" cy="30" r="3.2"/>
+    <circle cx="242" cy="48" r="2.8"/>
+    <circle cx="288" cy="34" r="2.4"/>
+    <circle cx="136" cy="86" r="2.2"/>
+    <circle cx="222" cy="78" r="2.5"/>
+  </g>
+</svg>

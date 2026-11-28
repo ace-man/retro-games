@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="264" viewBox="0 0 320 220" fill="none">
+  <defs>
+    <linearGradient id="oWater" x1="0" y1="0" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3cd2ff"/>
+      <stop offset="48%" stop-color="#1390e6"/>
+      <stop offset="100%" stop-color="#0b4ea3"/>
+    </linearGradient>
+    <linearGradient id="oRay" x1="0" y1="0" x2="0" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c4f8ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#c4f8ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="oSand" x1="0" y1="168" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffe08c"/>
+      <stop offset="100%" stop-color="#e3ad4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" fill="url(#oWater)"/>
+  <!-- Sunlit underwater light shafts -->
+  <polygon points="62,0 112,0 84,180 28,180" fill="url(#oRay)"/>
+  <polygon points="150,0 206,0 184,180 124,180" fill="url(#oRay)"/>
+  <polygon points="236,0 282,0 268,180 222,180" fill="url(#oRay)"/>
+  <!-- Gentle top surface ripples -->
+  <path d="M0 18 Q40 8 80 18 Q120 28 160 18 Q200 8 240 18 Q280 28 320 18 L320 0 L0 0 Z" fill="#9cf3ff" opacity="0.45"/>
+  <!-- Swaying kelp & seaweed -->
+  <path d="M36 210 Q24 176 38 145 Q48 122 36 102" stroke="#18b88a" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M54 212 Q66 184 52 158 Q44 140 54 126" stroke="#22cf99" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M272 210 Q284 176 270 144 Q260 120 274 98" stroke="#18b88a" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M292 212 Q280 186 292 162" stroke="#22cf99" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- Coral reef silhouettes -->
+  <path d="M76 196 C70 176 78 166 84 174 C88 158 99 162 96 178 C104 170 112 178 104 196 Z" fill="#ff738f"/>
+  <path d="M222 198 C216 180 224 170 231 178 C236 164 248 168 244 182 C252 176 258 184 250 198 Z" fill="#ff9f4d"/>
+  <!-- Warm sandy ocean floor -->
+  <path d="M0 184 Q80 166 160 182 Q240 196 320 178 L320 220 L0 220 Z" fill="url(#oSand)"/>
+  <!-- Cute pink starfish on sand -->
+  <path d="M160 189 L163 197 L172 197 L165 202 L168 210 L160 205 L152 210 L155 202 L148 197 L157 197 Z" fill="#ff6b8b" stroke="#c43b5e" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Floating shimmering bubbles -->
+  <g stroke="#d4fbff" stroke-width="1.8" fill="#ffffff" fill-opacity="0.22">
+    <circle cx="96" cy="76" r="7"/>
+    <circle cx="110" cy="56" r="4.5"/>
+    <circle cx="222" cy="84" r="8"/>
+    <circle cx="208" cy="60" r="5"/>
+    <circle cx="152" cy="48" r="5.5"/>
+  </g>
+</svg>

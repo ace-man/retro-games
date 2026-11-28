@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="fishOrange" cx="35%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#ffb84d"/>
+      <stop offset="55%" stop-color="#ff7a24"/>
+      <stop offset="100%" stop-color="#d4450d"/>
+    </radialGradient>
+    <linearGradient id="finGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffcf54"/>
+      <stop offset="100%" stop-color="#f26419"/>
+    </linearGradient>
+  </defs>
+  <!-- Rising bubbles -->
+  <circle cx="18" cy="36" r="5" fill="#c7f6ff" stroke="#4cc4f0" stroke-width="1.8" opacity="0.9"/>
+  <circle cx="25" cy="23" r="3.2" fill="#e6fbff" stroke="#4cc4f0" stroke-width="1.5" opacity="0.85"/>
+  <!-- Dorsal fin -->
+  <path d="M44 37 C54 21 76 22 84 40 Z" fill="url(#finGrad)" stroke="#8c2b08" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Bottom pelvic fin -->
+  <path d="M52 91 C59 104 74 103 77 90 Z" fill="url(#finGrad)" stroke="#8c2b08" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Tail fin -->
+  <path d="M88 64 L114 39 C119 49 119 79 114 89 Z" fill="url(#finGrad)" stroke="#8c2b08" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Plump clownfish body -->
+  <ellipse cx="55" cy="65" rx="39" ry="29" fill="url(#fishOrange)" stroke="#8c2b08" stroke-width="2.8"/>
+  <!-- White clownfish stripes with dark edges -->
+  <path d="M51 37 C56 54 56 76 51 93 C58 94 64 93 68 91 C72 75 72 55 68 39 C63 37 57 36 51 37 Z" fill="#ffffff" stroke="#2c2433" stroke-width="2.2"/>
+  <path d="M81 45 C84 57 84 73 81 85 C86 83 89 80 91 76 C93 69 93 61 91 54 C89 50 86 47 81 45 Z" fill="#ffffff" stroke="#2c2433" stroke-width="2"/>
+  <!-- Gloss highlight -->
+  <ellipse cx="44" cy="49" rx="13" ry="5" transform="rotate(-14 44 49)" fill="#ffe49e" opacity="0.55"/>
+  <!-- Side fin -->
+  <path d="M60 68 C70 67 77 74 73 82 C66 84 58 79 56 72 Z" fill="#ffae38" stroke="#8c2b08" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Big sparkling eye -->
+  <circle cx="35" cy="59" r="9" fill="#ffffff" stroke="#59200b" stroke-width="2"/>
+  <circle cx="33.8" cy="59.4" r="5.2" fill="#181624"/>
+  <circle cx="31.8" cy="57.2" r="2.2" fill="#ffffff"/>
+  <!-- Rosy cheek & happy smile -->
+  <ellipse cx="41" cy="72" rx="4.5" ry="2.8" fill="#ff6b94" opacity="0.5"/>
+  <path d="M18 71 Q26 78 35 73" stroke="#752308" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+</svg>

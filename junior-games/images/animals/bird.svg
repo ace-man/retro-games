@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="birdBody" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#6ce0ff"/>
+      <stop offset="55%" stop-color="#28a8f0"/>
+      <stop offset="100%" stop-color="#1470bd"/>
+    </radialGradient>
+    <radialGradient id="birdBelly" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#fffef0"/>
+      <stop offset="100%" stop-color="#d4f2ff"/>
+    </radialGradient>
+    <linearGradient id="birdWing" x1="50" y1="54" x2="96" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#48c4ff"/>
+      <stop offset="100%" stop-color="#1368b5"/>
+    </linearGradient>
+    <linearGradient id="beakGrad" x1="20" y1="48" x2="36" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffe15c"/>
+      <stop offset="100%" stop-color="#f28c18"/>
+    </linearGradient>
+  </defs>
+  <!-- Tail feathers -->
+  <path d="M90 73 L116 58 C118 65 114 73 105 78 L115 80 C112 86 103 88 92 84 Z" fill="#1778c7" stroke="#0d4a82" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Little feet -->
+  <g stroke="#d97714" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M54 99 L54 111 M46 112 L54 110 L60 114"/>
+    <path d="M72 99 L72 111 M66 112 L72 110 L79 113"/>
+  </g>
+  <!-- Head crest feathers -->
+  <path d="M52 28 C52 17 61 14 66 24 C70 16 79 19 75 29" fill="#32b5f5" stroke="#0d4a82" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Plump songbird body -->
+  <path d="M32 58 C32 34 50 24 68 29 C86 34 98 54 96 76 C94 94 79 102 60 101 C41 100 30 85 32 58 Z" fill="url(#birdBody)" stroke="#0d4a82" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Soft cream belly -->
+  <path d="M35 67 C37 86 49 97 64 98 C74 98 81 94 84 87 C73 84 61 74 53 63 C46 61 40 63 35 67 Z" fill="url(#birdBelly)"/>
+  <!-- Raised happy wing -->
+  <path d="M58 63 C72 52 96 52 104 65 C99 79 84 86 67 84 C59 83 54 72 58 63 Z" fill="url(#birdWing)" stroke="#0d4a82" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M71 67 Q84 65 94 69" stroke="#a6e6ff" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
+  <!-- Gloss highlight -->
+  <ellipse cx="59" cy="39" rx="11" ry="5" transform="rotate(-14 59 39)" fill="#b8f0ff" opacity="0.55"/>
+  <!-- Beak -->
+  <path d="M35 49 L17 55 L35 61 Z" fill="url(#beakGrad)" stroke="#9e4d08" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M23 55 L35 56" stroke="#9e4d08" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Eye & cheek -->
+  <circle cx="48" cy="49" r="6.8" fill="#ffffff" stroke="#0d4a82" stroke-width="1.8"/>
+  <circle cx="46.8" cy="49.4" r="4.1" fill="#181c29"/>
+  <circle cx="45.2" cy="47.4" r="1.8" fill="#ffffff"/>
+  <ellipse cx="55" cy="59" rx="5.5" ry="3.5" fill="#ff7fa8" opacity="0.55"/>
+</svg>

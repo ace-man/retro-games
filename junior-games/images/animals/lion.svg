@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="maneGrad" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f58a2c"/>
+      <stop offset="65%" stop-color="#d45e16"/>
+      <stop offset="100%" stop-color="#9e3d0a"/>
+    </radialGradient>
+    <radialGradient id="faceGrad" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffe785"/>
+      <stop offset="60%" stop-color="#f9c242"/>
+      <stop offset="100%" stop-color="#df961d"/>
+    </radialGradient>
+    <radialGradient id="muzzleGrad" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fff8de"/>
+      <stop offset="100%" stop-color="#f5dea6"/>
+    </radialGradient>
+  </defs>
+  <!-- Fluffy scalloped mane -->
+  <g fill="url(#maneGrad)" stroke="#7a2c08" stroke-width="2.6" stroke-linejoin="round">
+    <circle cx="64" cy="24" r="16"/>
+    <circle cx="86" cy="29" r="16"/>
+    <circle cx="101" cy="46" r="16"/>
+    <circle cx="104" cy="68" r="16"/>
+    <circle cx="96" cy="90" r="16"/>
+    <circle cx="77" cy="103" r="16"/>
+    <circle cx="51" cy="103" r="16"/>
+    <circle cx="32" cy="90" r="16"/>
+    <circle cx="24" cy="68" r="16"/>
+    <circle cx="27" cy="46" r="16"/>
+    <circle cx="42" cy="29" r="16"/>
+  </g>
+  <circle cx="64" cy="64" r="42" fill="url(#maneGrad)"/>
+  <!-- Round ears -->
+  <circle cx="36" cy="37" r="12" fill="url(#faceGrad)" stroke="#8c4e0e" stroke-width="2.4"/>
+  <circle cx="36" cy="37" r="6.5" fill="#f7a88f"/>
+  <circle cx="92" cy="37" r="12" fill="url(#faceGrad)" stroke="#8c4e0e" stroke-width="2.4"/>
+  <circle cx="92" cy="37" r="6.5" fill="#f7a88f"/>
+  <!-- Golden face -->
+  <circle cx="64" cy="66" r="34" fill="url(#faceGrad)" stroke="#8c4e0e" stroke-width="2.6"/>
+  <ellipse cx="52" cy="44" rx="11" ry="5.5" transform="rotate(-18 52 44)" fill="#fff4bd" opacity="0.55"/>
+  <!-- Cute forehead tufts -->
+  <path d="M57 34 Q64 25 71 34" stroke="#b54c12" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+  <!-- Soft muzzle -->
+  <ellipse cx="64" cy="77" rx="18" ry="13" fill="url(#muzzleGrad)" stroke="#b37820" stroke-width="1.8"/>
+  <!-- Eyes -->
+  <g>
+    <circle cx="50" cy="59" r="6.5" fill="#ffffff" stroke="#5e2e0c" stroke-width="1.8"/>
+    <circle cx="78" cy="59" r="6.5" fill="#ffffff" stroke="#5e2e0c" stroke-width="1.8"/>
+    <circle cx="50.8" cy="59.6" r="3.9" fill="#231618"/>
+    <circle cx="77.2" cy="59.6" r="3.9" fill="#231618"/>
+    <circle cx="49" cy="57.6" r="1.7" fill="#ffffff"/>
+    <circle cx="75.4" cy="57.6" r="1.7" fill="#ffffff"/>
+  </g>
+  <!-- Rosy cheeks -->
+  <ellipse cx="41" cy="71" rx="6" ry="3.8" fill="#ff7c9c" opacity="0.55"/>
+  <ellipse cx="87" cy="71" rx="6" ry="3.8" fill="#ff7c9c" opacity="0.55"/>
+  <!-- Whiskers -->
+  <g stroke="#7a3e14" stroke-width="2" stroke-linecap="round" opacity="0.65">
+    <path d="M44 74 L30 71 M44 79 L30 82"/>
+    <path d="M84 74 L98 71 M84 79 L98 82"/>
+  </g>
+  <!-- Triangle nose & happy mouth -->
+  <path d="M56 70 Q64 67 72 70 L64 79 Z" fill="#8c3b19" stroke="#5e230c" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M64 79 L64 83 M56 83 Q60 88 64 83 Q68 88 72 83" stroke="#5e230c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

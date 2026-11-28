@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="woolGrad" cx="42%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f2f5f7"/>
+      <stop offset="100%" stop-color="#d2dce3"/>
+    </radialGradient>
+    <radialGradient id="sheepFace" cx="44%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#7a7078"/>
+      <stop offset="65%" stop-color="#524950"/>
+      <stop offset="100%" stop-color="#362f35"/>
+    </radialGradient>
+  </defs>
+  <!-- Fluffy outer wool cloud -->
+  <g fill="url(#woolGrad)" stroke="#92a1ad" stroke-width="2.5">
+    <circle cx="64" cy="27" r="17"/>
+    <circle cx="86" cy="33" r="17"/>
+    <circle cx="99" cy="52" r="17"/>
+    <circle cx="98" cy="76" r="17"/>
+    <circle cx="82" cy="94" r="17"/>
+    <circle cx="64" cy="99" r="17"/>
+    <circle cx="46" cy="94" r="17"/>
+    <circle cx="30" cy="76" r="17"/>
+    <circle cx="29" cy="52" r="17"/>
+    <circle cx="42" cy="33" r="17"/>
+  </g>
+  <circle cx="64" cy="63" r="36" fill="url(#woolGrad)"/>
+  <!-- Cute droopy ears -->
+  <ellipse cx="29" cy="60" rx="13" ry="7.5" transform="rotate(-18 29 60)" fill="url(#sheepFace)" stroke="#241e23" stroke-width="2.4"/>
+  <ellipse cx="29" cy="61" rx="7.5" ry="3.5" transform="rotate(-18 29 61)" fill="#f2a7be"/>
+  <ellipse cx="99" cy="60" rx="13" ry="7.5" transform="rotate(18 99 60)" fill="url(#sheepFace)" stroke="#241e23" stroke-width="2.4"/>
+  <ellipse cx="99" cy="61" rx="7.5" ry="3.5" transform="rotate(18 99 61)" fill="#f2a7be"/>
+  <!-- Sweet dark face -->
+  <ellipse cx="64" cy="69" rx="25" ry="24" fill="url(#sheepFace)" stroke="#241e23" stroke-width="2.6"/>
+  <!-- Fluffy forehead wool tuft -->
+  <g fill="#ffffff" stroke="#a8b7c4" stroke-width="2">
+    <circle cx="52" cy="47" r="10"/>
+    <circle cx="64" cy="43" r="11"/>
+    <circle cx="76" cy="47" r="10"/>
+  </g>
+  <ellipse cx="64" cy="46" rx="16" ry="7" fill="#ffffff"/>
+  <!-- Bright eyes on dark face -->
+  <circle cx="53" cy="66" r="6.4" fill="#ffffff" stroke="#241e23" stroke-width="1.6"/>
+  <circle cx="75" cy="66" r="6.4" fill="#ffffff" stroke="#241e23" stroke-width="1.6"/>
+  <circle cx="53.6" cy="66.4" r="3.8" fill="#18151c"/>
+  <circle cx="74.4" cy="66.4" r="3.8" fill="#18151c"/>
+  <circle cx="52" cy="64.6" r="1.6" fill="#ffffff"/>
+  <circle cx="72.8" cy="64.6" r="1.6" fill="#ffffff"/>
+  <!-- Rosy cheeks & gentle Y-mouth -->
+  <ellipse cx="45" cy="76" rx="4.8" ry="2.8" fill="#ff8ab3" opacity="0.55"/>
+  <ellipse cx="83" cy="76" rx="4.8" ry="2.8" fill="#ff8ab3" opacity="0.55"/>
+  <path d="M60 76 L64 79 L68 76 M64 79 L64 83 M57 83 Q64 89 71 83" stroke="#ffdbe8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

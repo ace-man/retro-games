@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="cowWhite" cx="42%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#f2f0eb"/>
+      <stop offset="100%" stop-color="#d6d1c9"/>
+    </radialGradient>
+    <radialGradient id="cowSnout" cx="48%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#ffcce0"/>
+      <stop offset="65%" stop-color="#ff9ec0"/>
+      <stop offset="100%" stop-color="#e3769d"/>
+    </radialGradient>
+    <linearGradient id="hornGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff0b8"/>
+      <stop offset="100%" stop-color="#d9a148"/>
+    </linearGradient>
+  </defs>
+  <!-- Cute curved horns -->
+  <path d="M40 35 C33 21 38 14 46 18 C47 24 49 28 52 32 Z" fill="url(#hornGrad)" stroke="#7d5618" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M88 35 C95 21 90 14 82 18 C81 24 79 28 76 32 Z" fill="url(#hornGrad)" stroke="#7d5618" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Floppy ears -->
+  <ellipse cx="24" cy="48" rx="15" ry="9" transform="rotate(-18 24 48)" fill="#353440" stroke="#1e1d26" stroke-width="2.4"/>
+  <ellipse cx="25" cy="49" rx="9" ry="4.5" transform="rotate(-18 25 49)" fill="#ffadc9"/>
+  <ellipse cx="104" cy="48" rx="15" ry="9" transform="rotate(18 104 48)" fill="#353440" stroke="#1e1d26" stroke-width="2.4"/>
+  <ellipse cx="103" cy="49" rx="9" ry="4.5" transform="rotate(18 103 49)" fill="#ffadc9"/>
+  <!-- Head -->
+  <rect x="28" y="28" width="72" height="68" rx="34" fill="url(#cowWhite)" stroke="#474452" stroke-width="2.8"/>
+  <!-- Cow spots -->
+  <path d="M68 29 C82 30 95 40 97 54 C85 57 73 51 71 42 C69 36 67 32 68 29 Z" fill="#32313d"/>
+  <ellipse cx="38" cy="64" rx="8" ry="11" transform="rotate(14 38 64)" fill="#32313d"/>
+  <!-- Expressive eyes -->
+  <circle cx="48" cy="56" r="6.8" fill="#ffffff" stroke="#2d2a38" stroke-width="1.8"/>
+  <circle cx="80" cy="56" r="6.8" fill="#ffffff" stroke="#2d2a38" stroke-width="1.8"/>
+  <circle cx="48.8" cy="56.5" r="4.1" fill="#1b1924"/>
+  <circle cx="79.2" cy="56.5" r="4.1" fill="#1b1924"/>
+  <circle cx="47.2" cy="54.5" r="1.8" fill="#ffffff"/>
+  <circle cx="77.6" cy="54.5" r="1.8" fill="#ffffff"/>
+  <!-- Big soft pink snout -->
+  <ellipse cx="64" cy="84" rx="32" ry="20" fill="url(#cowSnout)" stroke="#a8486b" stroke-width="2.6"/>
+  <ellipse cx="52" cy="73" rx="10" ry="4" fill="#ffe6f0" opacity="0.55"/>
+  <!-- Nostrils & gentle smile -->
+  <ellipse cx="51" cy="81" rx="4.2" ry="6" transform="rotate(-14 51 81)" fill="#8c3354"/>
+  <ellipse cx="77" cy="81" rx="4.2" ry="6" transform="rotate(14 77 81)" fill="#8c3354"/>
+  <path d="M54 93 Q64 99 74 93" stroke="#7a2a47" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+</svg>

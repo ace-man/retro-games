@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="264" viewBox="0 0 320 220" fill="none">
+  <defs>
+    <linearGradient id="fSky" x1="0" y1="0" x2="0" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#69ceff"/>
+      <stop offset="100%" stop-color="#c9f1ff"/>
+    </linearGradient>
+    <linearGradient id="fGrass1" x1="0" y1="120" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8fe858"/>
+      <stop offset="100%" stop-color="#4db336"/>
+    </linearGradient>
+    <linearGradient id="fGrass2" x1="0" y1="154" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6ed442"/>
+      <stop offset="100%" stop-color="#379428"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" fill="url(#fSky)"/>
+  <!-- Cheerful sun -->
+  <circle cx="268" cy="42" r="24" fill="#ffe44d"/>
+  <circle cx="268" cy="42" r="32" fill="#ffe44d" opacity="0.28"/>
+  <!-- Puffy clouds -->
+  <g fill="#ffffff" opacity="0.92">
+    <circle cx="56" cy="42" r="16"/>
+    <circle cx="74" cy="36" r="20"/>
+    <circle cx="94" cy="43" r="15"/>
+    <rect x="54" y="42" width="42" height="16" rx="8"/>
+  </g>
+  <!-- Rolling green pasture hills -->
+  <path d="M0 144 Q90 108 184 138 Q255 118 320 138 L320 220 L0 220 Z" fill="url(#fGrass1)"/>
+  <!-- Classic cozy red barn -->
+  <g>
+    <polygon points="36,102 68,72 100,102" fill="#b8242e" stroke="#6e1118" stroke-width="2.4" stroke-linejoin="round"/>
+    <rect x="42" y="102" width="52" height="44" fill="#e63946" stroke="#6e1118" stroke-width="2.4"/>
+    <!-- Barn hayloft window & X-braced door -->
+    <rect x="61" y="88" width="14" height="11" rx="2" fill="#4a1f16" stroke="#ffffff" stroke-width="2"/>
+    <rect x="54" y="114" width="28" height="32" fill="#b8242e" stroke="#ffffff" stroke-width="2.4"/>
+    <path d="M54 114 L82 146 M82 114 L54 146" stroke="#ffffff" stroke-width="2"/>
+    <!-- Silo beside barn -->
+    <rect x="96" y="88" width="22" height="58" fill="#f0ebe1" stroke="#8c7d6b" stroke-width="2"/>
+    <path d="M96 88 A11 11 0 0 1 118 88 Z" fill="#c93640" stroke="#6e1118" stroke-width="2"/>
+  </g>
+  <!-- Wooden pasture fence -->
+  <g fill="#d99a5b" stroke="#7d4c20" stroke-width="1.8">
+    <rect x="0" y="148" width="320" height="7"/>
+    <rect x="0" y="162" width="320" height="7"/>
+    <rect x="18" y="138" width="10" height="42" rx="2"/>
+    <rect x="78" y="138" width="10" height="42" rx="2"/>
+    <rect x="138" y="138" width="10" height="42" rx="2"/>
+    <rect x="198" y="138" width="10" height="42" rx="2"/>
+    <rect x="258" y="138" width="10" height="42" rx="2"/>
+  </g>
+  <!-- Foreground meadow -->
+  <path d="M0 176 Q110 158 215 176 Q274 166 320 174 L320 220 L0 220 Z" fill="url(#fGrass2)"/>
+  <!-- Little daisies -->
+  <g>
+    <circle cx="48" cy="196" r="4" fill="#ffffff"/>
+    <circle cx="48" cy="196" r="1.8" fill="#ffd93b"/>
+    <circle cx="122" cy="190" r="4" fill="#ffffff"/>
+    <circle cx="122" cy="190" r="1.8" fill="#ffd93b"/>
+    <circle cx="242" cy="194" r="4.5" fill="#ffffff"/>
+    <circle cx="242" cy="194" r="2" fill="#ffd93b"/>
+    <circle cx="286" cy="188" r="3.8" fill="#ffffff"/>
+    <circle cx="286" cy="188" r="1.7" fill="#ffd93b"/>
+  </g>
+</svg>

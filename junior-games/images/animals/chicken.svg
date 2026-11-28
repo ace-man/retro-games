@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="henBody" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#fff4e3"/>
+      <stop offset="100%" stop-color="#e8d0b3"/>
+    </radialGradient>
+    <linearGradient id="combRed" x1="48" y1="12" x2="76" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff6b6b"/>
+      <stop offset="100%" stop-color="#d92536"/>
+    </linearGradient>
+    <linearGradient id="henBeak" x1="18" y1="48" x2="36" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffe15c"/>
+      <stop offset="100%" stop-color="#f28c18"/>
+    </linearGradient>
+  </defs>
+  <!-- Orange chicken feet -->
+  <g stroke="#e07c14" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M54 99 L54 112 M46 113 L54 111 L61 114"/>
+    <path d="M74 99 L74 112 M67 113 L74 111 L82 114"/>
+  </g>
+  <!-- Red comb on head -->
+  <path d="M44 33 C40 20 51 16 55 24 C59 13 71 15 70 26 C77 20 85 27 77 36 Z" fill="url(#combRed)" stroke="#8c1420" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Tail feathers -->
+  <path d="M90 60 C102 47 113 48 113 58 C119 59 118 70 109 73 C114 78 107 87 95 83 Z" fill="url(#henBody)" stroke="#8c6d50" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Plump cozy hen body -->
+  <path d="M32 62 C32 38 47 28 63 31 C76 34 81 47 88 55 C99 63 101 84 89 95 C77 104 51 104 39 94 C31 87 30 74 32 62 Z" fill="url(#henBody)" stroke="#8c6d50" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Scalloped wing -->
+  <path d="M56 67 C71 60 88 64 90 77 C86 88 69 91 58 84 C53 81 51 71 56 67 Z" fill="#f5e3cc" stroke="#8c6d50" stroke-width="2.3" stroke-linejoin="round"/>
+  <!-- Cute red wattle -->
+  <ellipse cx="36" cy="64" rx="4.5" ry="6" fill="url(#combRed)" stroke="#8c1420" stroke-width="1.8"/>
+  <!-- Beak -->
+  <path d="M35 49 L18 55 L35 61 Z" fill="url(#henBeak)" stroke="#9e4d08" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Eye & cheek -->
+  <circle cx="48" cy="49" r="6.4" fill="#ffffff" stroke="#75583c" stroke-width="1.8"/>
+  <circle cx="47" cy="49.4" r="3.9" fill="#1e1714"/>
+  <circle cx="45.4" cy="47.6" r="1.7" fill="#ffffff"/>
+  <ellipse cx="55" cy="59" rx="5.5" ry="3.5" fill="#ff7fa3" opacity="0.58"/>
+</svg>

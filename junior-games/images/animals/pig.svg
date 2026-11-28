@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="pigPink" cx="40%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#ffd1e3"/>
+      <stop offset="55%" stop-color="#ff9ec2"/>
+      <stop offset="100%" stop-color="#e36d9b"/>
+    </radialGradient>
+    <radialGradient id="pigSnout" cx="45%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffb0cf"/>
+      <stop offset="70%" stop-color="#f272a2"/>
+      <stop offset="100%" stop-color="#c9497a"/>
+    </radialGradient>
+  </defs>
+  <!-- Perky folded pig ears -->
+  <path d="M26 49 C18 27 28 16 46 27 L49 44 Z" fill="url(#pigPink)" stroke="#a13d67" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M29 44 C25 32 31 26 42 32 L43 42 Z" fill="#f582ae"/>
+  <path d="M102 49 C110 27 100 16 82 27 L79 44 Z" fill="url(#pigPink)" stroke="#a13d67" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M99 44 C103 32 97 26 86 32 L85 42 Z" fill="#f582ae"/>
+  <!-- Round rosy head -->
+  <circle cx="64" cy="66" r="40" fill="url(#pigPink)" stroke="#a13d67" stroke-width="2.8"/>
+  <ellipse cx="50" cy="40" rx="13" ry="5.5" transform="rotate(-18 50 40)" fill="#fff0f6" opacity="0.55"/>
+  <!-- Sparkling eyes -->
+  <circle cx="47" cy="56" r="6.8" fill="#ffffff" stroke="#7a2a4c" stroke-width="1.8"/>
+  <circle cx="81" cy="56" r="6.8" fill="#ffffff" stroke="#7a2a4c" stroke-width="1.8"/>
+  <circle cx="47.8" cy="56.6" r="4.1" fill="#21141e"/>
+  <circle cx="80.2" cy="56.6" r="4.1" fill="#21141e"/>
+  <circle cx="46.2" cy="54.6" r="1.8" fill="#ffffff"/>
+  <circle cx="78.6" cy="54.6" r="1.8" fill="#ffffff"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="36" cy="70" rx="6.5" ry="4" fill="#ff5c93" opacity="0.45"/>
+  <ellipse cx="92" cy="70" rx="6.5" ry="4" fill="#ff5c93" opacity="0.45"/>
+  <!-- Big oval snout -->
+  <ellipse cx="64" cy="74" rx="20" ry="14" fill="url(#pigSnout)" stroke="#94325b" stroke-width="2.5"/>
+  <ellipse cx="56" cy="66" rx="6" ry="2.6" fill="#ffd9e8" opacity="0.5"/>
+  <ellipse cx="56" cy="74" rx="3.8" ry="5.6" fill="#731d41"/>
+  <ellipse cx="72" cy="74" rx="3.8" ry="5.6" fill="#731d41"/>
+  <!-- Happy smile -->
+  <path d="M52 93 Q64 101 76 93" stroke="#8a2c54" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+</svg>

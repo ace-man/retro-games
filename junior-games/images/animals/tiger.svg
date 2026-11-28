@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="tigerFur" cx="42%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffb854"/>
+      <stop offset="55%" stop-color="#f78520"/>
+      <stop offset="100%" stop-color="#cc520c"/>
+    </radialGradient>
+    <radialGradient id="tigerMuzzle" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffebd1"/>
+    </radialGradient>
+  </defs>
+  <!-- Round ears -->
+  <circle cx="33" cy="36" r="14" fill="url(#tigerFur)" stroke="#6e2908" stroke-width="2.6"/>
+  <circle cx="33" cy="36" r="7.5" fill="#ffb8b8"/>
+  <circle cx="95" cy="36" r="14" fill="url(#tigerFur)" stroke="#6e2908" stroke-width="2.6"/>
+  <circle cx="95" cy="36" r="7.5" fill="#ffb8b8"/>
+  <!-- Tiger head with cheek ruffs -->
+  <path d="M26 62 C26 39 43 26 64 26 C85 26 102 39 102 62 C108 72 104 86 92 91 C84 99 75 103 64 103 C53 103 44 99 36 91 C24 86 20 72 26 62 Z" fill="url(#tigerFur)" stroke="#6e2908" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- White lower face / cheek fur -->
+  <path d="M29 73 C37 70 46 72 52 77 L76 77 C82 72 91 70 99 73 C99 86 85 101 64 101 C43 101 29 86 29 73 Z" fill="url(#tigerMuzzle)"/>
+  <!-- Bold tiger stripes -->
+  <g fill="#2b1912">
+    <path d="M64 27 L59 42 L64 39 L69 42 Z"/>
+    <path d="M51 29 L53 41 L57 38 Z"/>
+    <path d="M77 29 L75 41 L71 38 Z"/>
+    <path d="M27 56 L40 59 L27 64 Z"/>
+    <path d="M26 68 L39 70 L28 76 Z"/>
+    <path d="M101 56 L88 59 L101 64 Z"/>
+    <path d="M102 68 L89 70 L100 76 Z"/>
+  </g>
+  <!-- Eyes -->
+  <circle cx="48" cy="58" r="6.6" fill="#ffffff" stroke="#5e2408" stroke-width="1.8"/>
+  <circle cx="80" cy="58" r="6.6" fill="#ffffff" stroke="#5e2408" stroke-width="1.8"/>
+  <circle cx="48.8" cy="58.5" r="4" fill="#1e1714"/>
+  <circle cx="79.2" cy="58.5" r="4" fill="#1e1714"/>
+  <circle cx="47.2" cy="56.7" r="1.7" fill="#ffffff"/>
+  <circle cx="77.6" cy="56.7" r="1.7" fill="#ffffff"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="38" cy="72" rx="5.5" ry="3.5" fill="#ff7a9e" opacity="0.55"/>
+  <ellipse cx="90" cy="72" rx="5.5" ry="3.5" fill="#ff7a9e" opacity="0.55"/>
+  <!-- Whiskers -->
+  <g stroke="#5e2408" stroke-width="2" stroke-linecap="round" opacity="0.7">
+    <path d="M43 78 L25 75 M43 83 L26 86"/>
+    <path d="M85 78 L103 75 M85 83 L102 86"/>
+  </g>
+  <!-- Cute pink nose & smile -->
+  <path d="M56 71 Q64 68 72 71 L64 80 Z" fill="#f26b8a" stroke="#6e2908" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M64 80 L64 84 M55 85 Q59.5 90 64 84 Q68.5 90 73 85" stroke="#5e2408" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

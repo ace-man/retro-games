@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="furGrad" cx="40%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#b8733b"/>
+      <stop offset="60%" stop-color="#874d22"/>
+      <stop offset="100%" stop-color="#5c3012"/>
+    </radialGradient>
+    <radialGradient id="maskGrad" cx="48%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#ffe7c7"/>
+      <stop offset="70%" stop-color="#f7c994"/>
+      <stop offset="100%" stop-color="#e3a668"/>
+    </radialGradient>
+  </defs>
+  <!-- Big round ears -->
+  <circle cx="24" cy="60" r="17" fill="url(#furGrad)" stroke="#47230c" stroke-width="2.6"/>
+  <circle cx="24" cy="60" r="10.5" fill="url(#maskGrad)" stroke="#b57a45" stroke-width="1.8"/>
+  <circle cx="104" cy="60" r="17" fill="url(#furGrad)" stroke="#47230c" stroke-width="2.6"/>
+  <circle cx="104" cy="60" r="10.5" fill="url(#maskGrad)" stroke="#b57a45" stroke-width="1.8"/>
+  <!-- Cute hair swirl on top -->
+  <path d="M58 26 C55 15 69 12 71 21 C72 26 65 28 63 24" stroke="#6b3816" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- Head -->
+  <circle cx="64" cy="64" r="39" fill="url(#furGrad)" stroke="#47230c" stroke-width="2.8"/>
+  <ellipse cx="52" cy="36" rx="12" ry="5" transform="rotate(-14 52 36)" fill="#d6955c" opacity="0.45"/>
+  <!-- Heart-shaped face mask -->
+  <path d="M64 49 C58 37 36 39 36 57 C36 65 39 70 36 78 C36 93 48 101 64 101 C80 101 92 93 92 78 C89 70 92 65 92 57 C92 39 70 37 64 49 Z" fill="url(#maskGrad)" stroke="#b87b44" stroke-width="2"/>
+  <!-- Expressive eyes -->
+  <circle cx="51" cy="59" r="6.8" fill="#ffffff" stroke="#47230c" stroke-width="1.8"/>
+  <circle cx="77" cy="59" r="6.8" fill="#ffffff" stroke="#47230c" stroke-width="1.8"/>
+  <circle cx="51.6" cy="59.6" r="4.1" fill="#1e1312"/>
+  <circle cx="76.4" cy="59.6" r="4.1" fill="#1e1312"/>
+  <circle cx="49.8" cy="57.6" r="1.8" fill="#ffffff"/>
+  <circle cx="74.6" cy="57.6" r="1.8" fill="#ffffff"/>
+  <!-- Cute nostrils -->
+  <ellipse cx="60" cy="70" rx="2.4" ry="1.6" transform="rotate(-18 60 70)" fill="#6e3a19"/>
+  <ellipse cx="68" cy="70" rx="2.4" ry="1.6" transform="rotate(18 68 70)" fill="#6e3a19"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="42" cy="74" rx="6.2" ry="3.8" fill="#ff7a9e" opacity="0.5"/>
+  <ellipse cx="86" cy="74" rx="6.2" ry="3.8" fill="#ff7a9e" opacity="0.5"/>
+  <!-- Big happy grin -->
+  <path d="M47 79 Q64 93 81 79" stroke="#542910" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M55 84 Q64 90 73 84 Q64 81 55 84 Z" fill="#ff6b8a"/>
+</svg>

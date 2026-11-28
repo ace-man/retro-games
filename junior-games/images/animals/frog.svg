@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="frogGreen" cx="42%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#9cf268"/>
+      <stop offset="55%" stop-color="#53c73c"/>
+      <stop offset="100%" stop-color="#2b8c25"/>
+    </radialGradient>
+    <radialGradient id="frogBelly" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f4ffcf"/>
+      <stop offset="100%" stop-color="#c8f092"/>
+    </radialGradient>
+  </defs>
+  <!-- Hind webbed feet -->
+  <path d="M23 96 C15 95 14 104 22 106 L34 105 C39 102 36 93 23 96 Z" fill="#3da82e" stroke="#1e6119" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M105 96 C113 95 114 104 106 106 L94 105 C89 102 92 93 105 96 Z" fill="#3da82e" stroke="#1e6119" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Plump frog body -->
+  <ellipse cx="64" cy="76" rx="42" ry="30" fill="url(#frogGreen)" stroke="#1e6119" stroke-width="2.8"/>
+  <!-- Soft cream belly -->
+  <ellipse cx="64" cy="87" rx="28" ry="16" fill="url(#frogBelly)"/>
+  <!-- Big raised eye bumps -->
+  <circle cx="42" cy="40" r="17" fill="url(#frogGreen)" stroke="#1e6119" stroke-width="2.8"/>
+  <circle cx="86" cy="40" r="17" fill="url(#frogGreen)" stroke="#1e6119" stroke-width="2.8"/>
+  <!-- Blend seam -->
+  <ellipse cx="64" cy="60" rx="34" ry="15" fill="url(#frogGreen)"/>
+  <!-- Big glossy eyes -->
+  <circle cx="42" cy="40" r="11.5" fill="#ffffff" stroke="#1e6119" stroke-width="2"/>
+  <circle cx="86" cy="40" r="11.5" fill="#ffffff" stroke="#1e6119" stroke-width="2"/>
+  <circle cx="43.2" cy="40.5" r="6.5" fill="#1b241c"/>
+  <circle cx="84.8" cy="40.5" r="6.5" fill="#1b241c"/>
+  <circle cx="40.6" cy="37.6" r="2.6" fill="#ffffff"/>
+  <circle cx="82.2" cy="37.6" r="2.6" fill="#ffffff"/>
+  <!-- Little nostrils -->
+  <circle cx="58" cy="60" r="2.1" fill="#1e6119"/>
+  <circle cx="70" cy="60" r="2.1" fill="#1e6119"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="34" cy="72" rx="7" ry="4.5" fill="#ff7fa3" opacity="0.58"/>
+  <ellipse cx="94" cy="72" rx="7" ry="4.5" fill="#ff7fa3" opacity="0.58"/>
+  <!-- Big joyful grin -->
+  <path d="M40 70 Q64 87 88 70" stroke="#1e6119" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+  <!-- Front little hands -->
+  <path d="M46 93 C44 102 42 108 48 109 C52 110 55 104 54 95" fill="url(#frogGreen)" stroke="#1e6119" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M82 93 C84 102 86 108 80 109 C76 110 73 104 74 95" fill="url(#frogGreen)" stroke="#1e6119" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

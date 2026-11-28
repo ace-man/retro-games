@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="eleSkin" cx="42%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#c3d4e8"/>
+      <stop offset="60%" stop-color="#8fa6c2"/>
+      <stop offset="100%" stop-color="#657b99"/>
+    </radialGradient>
+    <radialGradient id="eleEarInner" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffd1dc"/>
+      <stop offset="100%" stop-color="#f2a2b8"/>
+    </radialGradient>
+  </defs>
+  <!-- Big floppy ears -->
+  <path d="M36 37 C14 34 8 59 14 78 C20 94 37 96 44 82 Z" fill="url(#eleSkin)" stroke="#485a73" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M35 45 C20 45 16 62 20 75 C24 85 35 86 40 76 Z" fill="url(#eleEarInner)"/>
+  <path d="M92 37 C114 34 120 59 114 78 C108 94 91 96 84 82 Z" fill="url(#eleSkin)" stroke="#485a73" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M93 45 C108 45 112 62 108 75 C104 85 93 86 88 76 Z" fill="url(#eleEarInner)"/>
+  <!-- Round elephant head -->
+  <circle cx="64" cy="60" r="34" fill="url(#eleSkin)" stroke="#485a73" stroke-width="2.8"/>
+  <ellipse cx="52" cy="39" rx="12" ry="5.5" transform="rotate(-16 52 39)" fill="#e3eefc" opacity="0.55"/>
+  <!-- Cute top hair tuft -->
+  <path d="M59 26 Q64 18 69 26" stroke="#536680" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+  <!-- Little ivory tusks -->
+  <path d="M46 76 C42 84 44 92 50 93 C49 87 50 82 54 78 Z" fill="#fffdf2" stroke="#998b73" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M82 76 C86 84 84 92 78 93 C79 87 78 82 74 78 Z" fill="#fffdf2" stroke="#998b73" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Eyes -->
+  <circle cx="49" cy="56" r="6.4" fill="#ffffff" stroke="#485a73" stroke-width="1.8"/>
+  <circle cx="79" cy="56" r="6.4" fill="#ffffff" stroke="#485a73" stroke-width="1.8"/>
+  <circle cx="49.8" cy="56.5" r="3.8" fill="#1d222e"/>
+  <circle cx="78.2" cy="56.5" r="3.8" fill="#1d222e"/>
+  <circle cx="48.2" cy="54.7" r="1.7" fill="#ffffff"/>
+  <circle cx="76.6" cy="54.7" r="1.7" fill="#ffffff"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="40" cy="68" rx="6" ry="3.8" fill="#ff84ab" opacity="0.55"/>
+  <ellipse cx="88" cy="68" rx="6" ry="3.8" fill="#ff84ab" opacity="0.55"/>
+  <!-- Playful curled trunk -->
+  <path d="M55 68 C55 86 58 103 72 108 C83 111 91 104 89 96 C87 90 80 91 79 96 C78 98 75 98 73 95 C69 89 72 78 73 68" fill="url(#eleSkin)" stroke="#485a73" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Trunk wrinkles -->
+  <g stroke="#5b708c" stroke-width="2" stroke-linecap="round" opacity="0.6">
+    <path d="M59 77 Q64 79 69 77"/>
+    <path d="M59 85 Q64 87 69 85"/>
+    <path d="M62 93 Q66 95 70 92"/>
+  </g>
+</svg>

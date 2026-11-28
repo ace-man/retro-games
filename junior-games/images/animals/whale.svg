@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="whaleBody" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#69c8ff"/>
+      <stop offset="55%" stop-color="#2c8de8"/>
+      <stop offset="100%" stop-color="#175ba8"/>
+    </radialGradient>
+    <linearGradient id="whaleBelly" x1="20" y1="82" x2="78" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e8f9ff"/>
+      <stop offset="100%" stop-color="#b5e5ff"/>
+    </linearGradient>
+    <linearGradient id="spoutGrad" x1="52" y1="12" x2="52" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c4f6ff"/>
+      <stop offset="100%" stop-color="#58d5ff"/>
+    </linearGradient>
+  </defs>
+  <!-- Water spout -->
+  <path d="M53 45 C52 29 45 20 35 23 C31 24 30 28 33 30" stroke="url(#spoutGrad)" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+  <path d="M55 45 C56 28 64 19 74 22 C78 23 79 27 76 29" stroke="url(#spoutGrad)" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+  <circle cx="29" cy="24" r="3" fill="#9cf0ff"/>
+  <circle cx="80" cy="23" r="3" fill="#9cf0ff"/>
+  <circle cx="54" cy="17" r="3.2" fill="#c7f7ff"/>
+  <!-- Tail fluke -->
+  <path d="M95 75 C106 72 115 62 118 53 C111 53 102 58 98 66 C103 70 112 72 119 79 C112 83 102 84 93 80 Z" fill="url(#whaleBody)" stroke="#10427d" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Plump whale body -->
+  <path d="M16 74 C16 47 37 38 60 40 C82 42 93 60 99 75 C94 94 74 103 48 103 C26 103 16 92 16 74 Z" fill="url(#whaleBody)" stroke="#10427d" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Ribbed belly -->
+  <path d="M18 82 C30 79 49 79 66 84 C74 87 77 94 72 99 C64 102 55 103 46 103 C29 103 19 95 18 82 Z" fill="url(#whaleBelly)"/>
+  <g stroke="#7bc3eb" stroke-width="2" stroke-linecap="round">
+    <path d="M30 84 L28 99"/>
+    <path d="M41 83 L40 101"/>
+    <path d="M53 84 L52 101"/>
+    <path d="M64 87 L63 99"/>
+  </g>
+  <!-- Gloss highlight -->
+  <ellipse cx="46" cy="52" rx="15" ry="6" transform="rotate(-12 46 52)" fill="#a8e4ff" opacity="0.5"/>
+  <!-- Side flipper -->
+  <path d="M62 82 C72 84 82 92 79 100 C72 102 62 96 57 88 Z" fill="#257ed6" stroke="#10427d" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Friendly eye & cheek -->
+  <circle cx="38" cy="66" r="6.4" fill="#ffffff" stroke="#10427d" stroke-width="1.8"/>
+  <circle cx="37.2" cy="66.4" r="3.9" fill="#171b29"/>
+  <circle cx="35.6" cy="64.6" r="1.7" fill="#ffffff"/>
+  <ellipse cx="46" cy="74" rx="5.5" ry="3.3" fill="#ff8bb3" opacity="0.55"/>
+  <!-- Happy whale smile -->
+  <path d="M18 80 Q32 86 46 78" stroke="#10427d" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+</svg>
